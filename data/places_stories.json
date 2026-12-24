@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-24",
+  "description": "Curated historical shtetl and neighborhood notes for the Family Genealogy Archive.",
+  "place_notes": {
+    "brooklyn": {
+      "category": "childhood_block",
+      "era": "1950s–Present",
+      "headline": "Boro Park, Kensington & Williamsburg — Childhood Blocks & Family Roots",
+      "story": "Brooklyn is the single largest geographic hub in our archive, anchoring three generations of Friedman and Lieberman life. From Williamsburg (11211) where Yuda grew up after arriving from Bogotá, to Boro Park and Kensington (11219, 11215, 11220) where Moe was born and Toby Lieberman grew up, Brooklyn's avenues, yeshivos, and Shabbos tables bridged the Old World and modern American Jewish life.",
+      "landmarks": [
+        "Boro Park & Kensington (11219 / 11215 / 11220)",
+        "Williamsburg (11211)",
+        "Brooklyn Marriage & Community Archives"
+      ],
+      "street_photos": []
+    },
+    "miami_beach": {
+      "category": "childhood_block",
+      "era": "1994–Present",
+      "headline": "Miami Beach, Surfside & Bal Harbour — Coastal Family Chapters",
+      "story": "Around 1994, Leon and Miriam Weinschneider relocated from Colonia Polanco to Mid-Beach's Tower 41 on Pine Tree Drive before closing on their longtime Surfside home on Collins Avenue in January 1996, while Blima graduated from Bais Yaakov of North Miami Beach in 1998.",
+      "landmarks": [
+        "Tower 41, [address redacted]., Miami Beach (33140)",
+        "[address redacted]., Surfside",
+        "Bais Yaakov of North Miami Beach & Bal Harbour"
+      ],
+      "street_photos": []
+    },
+    "bogota": {
+      "category": "ancestral_hub",
+      "era": "Late 20th Century–Present",
+      "headline": "Bogotá, Colombia — Adult Home of Yuda Friedman",
+      "story": "Born August 19, 1954 (20 Av 5714) at Shaare Zedek Hospital in Jerusalem and raised in Batei Ungarin and Williamsburg, Brooklyn, Yuda Friedman later established a long-term chapter in Bogotá, Colombia—making Bogotá a living Latin American anchor of the Friedman family story.",
+      "landmarks": [
+        "Bogotá, Colombia (Yuda Friedman residence)"
+      ],
+      "street_photos": []
+    },
+    "mexico_city": {
+      "category": "childhood_block",
+      "era": "1920s–Present",
+      "headline": "Colonia Polanco, Mexico City — Yablonovich, Feldman & Weinschneider Decade",
+      "story": "Vibrant Latin American home of Efraim Menachem Mendel and Eva (Feldman Gancz) Yablonovich and HaGaon Rabbi Shmuel Tuvia Stern zt\"l. From c. 1984 to 1994, Leon and Miriam Weinschneider raised Blima, Jenny, and Mexico City-born Mark in Colonia Polanco while Leon worked alongside his father-in-law Efraim at Shul Beth Itzjak de Polanco on Eugenio Sue.",
+      "landmarks": [
+        "Colonia Polanco & Shul Beth Itzjak de Polanco (Eugenio Sue 20)",
+        "Panteón Jardín & Panteón Israelita",
+        "Yablonovich, Feldman & Stern Family Archives"
+      ],
+      "street_photos": []
+    },
+    "jerusalem": {
+      "category": "ancestral_hub",
+      "era": "1650–Present",
+      "headline": "Old Yishuv Jerusalem — From 1650 Nasi R' Uri Shraga Feivish Ashkenazi to the Salant, Schlank & Goldman Dynasties",
+      "story": "Jerusalem's connection to our family begins in 1650–1653, when Vilna Av Beit Din HaGaon Rabbi Uri Shraga Feivish ben Dovid Ashkenazi ascended as Nasi of Jerusalem. Nearly two centuries later, his male-line descendant HaTzaddik Rabbi Yosef Zundel of Salant settled in the Old City in December 1837 with his 7-year-old son Rabbi Yehudah Aryeh Leib Salant—who served 20+ years as Baal Koreh of Menahem Tzion in the Hurva Courtyard, co-founded Nachalat Shiv'a (1871), married second wife Bluma bat HaGaon R' Mordechai Schlank (1856 Amsterdam oleh), and passed away in Jerusalem during WWI at age ~84–88 leaving a house probated by daughters Rivka Levenson and Taube Wiedman in 1919–1920. Joined by Beit El kabbalist HaMekubal Rabbi Tzvi Aryeh Goldman (dual ancestor from Międzyrzec Podlaski, aliyah 1863) and Efrayim Eliezer & Alta Sarah Henya Goldman (buried side by side in December and July 1972 in Chevra Kadisha Chassidim Gush 3, Chelka 5, Row 10, Graves 80–81), Jerusalem saw the births of Bubby Beylah (1928), Aunt Pearl (1950), and Yuda Friedman (Aug 19, 1954 at Shaare Zedek Hospital).",
+      "landmarks": [
+        "Old City (Hurva Courtyard / Menahem Tzion, Nachalat Shiv'a 1871, Deutscher Platz & Beit El)",
+        "Batei Ungarin (Pressburger Shul), Mea Shearim, Batei Warsaw #7 & Rehov Even Yehoshua",
+        "Shaare Zedek Hospital (Yuda Friedman 1954 birthplace & Tzvi Aryeh Goldman 1948 wartime grave)",
+        "Har HaZeitim (Salant, Schlank & Goldman Matzeivot) & Har HaMenuchot (Gush 3, Chelka 5, Row 10, Graves 80–81)"
+      ],
+      "street_photos": []
+    },
+    "hajdunanas": {
+      "category": "ancestral_hub",
+      "era": "1850s–1988",
+      "headline": "Hajdúnánás, Hungary — Friedman, Landeszman & Na'eh Ancestral Shtetl & Municipal Domicile",
+      "story": "Home to ~1,000 observant Jews and two synagogues (including one whose cornerstone was laid by the Tzaddik of Kalov), Hajdúnánás was where master tailor and straw-hat maker Adolf Mór (Avraham Meir) Friedman (d. June 17, 1912) and Rozi (Rochel) Landeszman (d. March 2, 1925) recorded sixteen births across Houses #886, #1733, and #21—including Sara Sámuel, Perel Klein, Eszter Heilbraun, Lázár Friedmánn, Sámuel Henrik Friedmann, 2x-great-grandfather Yekusiel Yehuda ('Ksiel Yuda / Lajos', b. Dec 13, 1884), Mima Hinda Na'eh (1888–1928), Herman Friedman, Borbála Mermelstein, and Hermina Friedman (b. Mar 31, 1896). A 100% page-by-page audit of the 1916–1921 Hajdúnánás civil birth ledger proved Zaidy Avraham Meir Friedman (b. 6 Elul 1918) and his brothers were born and registered in their mother Pearl Lőwi's hometown of Carei (Nagykároly), while carrying Hajdúnánás as their inherited Hungarian legal domicile (községi illetőség) through their father Lajos.",
+      "landmarks": [
+        "Hajdúnánás Houses #886, #1733, #21 & #221",
+        "Hajdúnánás Jewish Cemetery (Restored Avraham Meir Friedman stone & Mima Hinda's standing 1928 matzeivah)"
+      ],
+      "street_photos": []
+    },
+    "abaujszanto": {
+      "category": "ancestral_hub",
+      "era": "1820s–1880s",
+      "headline": "Abaújszántó, Hungary — Earliest Documented Friedman Origins",
+      "story": "In northeastern Hungary's wine hills, Lezer (Lőrinc) Friedman and Hani Schwarz raised their family before the next generation settled in Hajdúnánás.",
+      "landmarks": [
+        "Abaúj County, Historic Hungary"
+      ],
+      "street_photos": []
+    },
+    "vlachovo": {
+      "category": "ancestral_hub",
+      "era": "1860s–1944",
+      "headline": "Ölyvös (Vlachovo), Carpathian Ruthenia — Angerman & Braun Shtetl",
+      "story": "Nestled in the Carpathian foothills of Zakarpattia, Ölyvös (Vlachovo) alongside nearby Bilky and Hreblia was home to Reb Aharon Angerman, Miriam Braun, and Bubby Suri Lieberman—preserved through 28 archival documents and testimonies.",
+      "landmarks": [
+        "Ölyvös (Vlachovo)",
+        "Bilky & Felsőkaraszló (Hreblia)"
+      ],
+      "street_photos": []
+    },
+    "lukow": {
+      "category": "ancestral_hub",
+      "era": "1870s–1930s",
+      "headline": "Łuków, Poland — Weinschneider Ancestral Town",
+      "story": "In eastern Poland, Yom Tov Lipman Wajbsznaider and Rev. Rabbi Abram Weinschneider rooted the Weinschneider family before carrying Torah scholarship and community leadership to Detroit, Chicago, and Mexico City.",
+      "landmarks": [
+        "Łuków, Lublin Voivodeship, Poland"
+      ],
+      "street_photos": []
+    },
+    "myszyniec": {
+      "category": "ancestral_hub",
+      "era": "1860s–1930s",
+      "headline": "Myszyniec & Łomża, Poland — Jabłonowicz (Yablonovich) Origins",
+      "story": "In the Kurpie region near Ostrołęka and Łomża, Pinches Jabłonowicz, Leia Bursztyn, and R' Itzjak Yaakov Yablonovich lived before the family crossed the Atlantic to build a new chapter in Mexico City.",
+      "landmarks": [
+        "Myszyniec, Poland",
+        "Ostrołęka & Łomża District"
+      ],
+      "street_photos": []
+    },
+    "lubashov": {
+      "category": "ancestral_hub",
+      "era": "1800s–1920s",
+      "headline": "Lubashov (Liubeshiv), Volhynia — Weingarten Chassidic Dynasty",
+      "story": "Seat of Admor Rabbi Shmaryahu Weingarten zt\"l and Rabbi Yaakov Leib of Lubashov—the spiritual lineage of Rebbetzin Feiga Sara Weinschneider a\"h.",
+      "landmarks": [
+        "Lubashov (Liubeshiv), Historic Volhynia"
+      ],
+      "street_photos": []
+    },
+    "chicago": {
+      "category": "childhood_block",
+      "era": "1920s–2008",
+      "headline": "Chicago & West Ridge, IL — Weinschneider & Meyers Community & Early Childhood Roots",
+      "story": "A multi-generational American anchor for the Weinschneider, Meyers, and Sobel lines. Rabbi Sidney and Sara (Meyers) Weinschneider led Chicago community life here, Leon and Miriam Weinschneider established their first West Ridge home (1979–c. 1984, where Blima was born in March 1980), and Blima later returned in young adulthood during her Coldwell Banker years (2001–2008).",
+      "landmarks": [
+        "West Ridge / Northtown (Sacramento, Richmond & Mozart Sts.)",
+        "Telshe Yeshiva – Chicago & Brisk Rabbinical Seminary",
+        "Greenleaf Ave., West Ridge (2001–2008)"
+      ],
+      "street_photos": []
+    },
+    "detroit": {
+      "category": "ancestral_hub",
+      "era": "1910s–1980s",
+      "headline": "Detroit, MI — Weinschneider, Meyers & Grushkin Pioneers",
+      "story": "Early 20th-century American gateway for Rev. Abram Weinschneider and the Meyers & Grushkin families, documented through 38 relatives and primary census records.",
+      "landmarks": [
+        "Detroit, Michigan"
+      ],
+      "street_photos": []
+    },
+    "krakow": {
+      "category": "ancestral_hub",
+      "era": "1520s–1700s",
+      "headline": "Kraków, Poland — 16th & 17th Century Rabbinical Roots (Megaleh Amukot)",
+      "story": "Our deepest documented Polish roots reach back to 16th-century Kraków, including Rabbi Natan Nata Shapira (the Megaleh Amukot, Gen -10) and HaKadosh Rabbi Yeshayahu of Kraków (Gen -8).",
+      "landmarks": [
+        "Kazimierz Quarter, Kraków"
+      ],
+      "street_photos": []
+    },
+    "vilnius": {
+      "category": "ancestral_hub",
+      "era": "1630s–1876",
+      "headline": "Vilnius (Vilna), Lithuania — 1640s Rabbinate of HaGaon R' Uri Shraga Feivish Ashkenazi",
+      "story": "As proven by HaTzaddik Rabbi Yosef Zundel of Salant's signed May 5, 1861 Jerusalem letter printed in Sefer Zir Yitzchak (Vilna, 1876) and Hillel Noach Maggid-Steinschneider's Ir Vilna (1900), our Salant male line descends directly from HaGaon Rabbi Uri Shraga Feivish ben Dovid Ashkenazi—disciple of the Maharam of Lublin who presided as Rosh Beit Din and Av Beit Din of Vilna in the 1640s alongside the Chelkat Mechokek and the Shach before ascending to Jerusalem as Nasi in 1650.",
+      "landmarks": [
+        "Great Synagogue & Historic Beit Din of Vilna (1640s)",
+        "Romm Widow & Brothers Press (1876 Sefer Zir Yitzchak & 1900 Ir Vilna)"
+      ],
+      "street_photos": []
+    },
+    "tampico": {
+      "category": "ancestral_hub",
+      "era": "1940–1960s",
+      "headline": "Tampico, Tamaulipas — WWII Mexican Haven & Bubby Miriam's Birthplace",
+      "story": "After landing at Veracruz in April 1940 under Mexican Order #36299, Piroska (\"Perla\") Feldman Gancz and Manuel Gancz anchored a close-knit family haven in Tampico, where Eva Feldman found refuge after WWII and where Miriam (\"Bubby Miriam\") Yablonovich Weinschneider was born in November 1959 at Durango 206, Colonia Campbell.",
+      "landmarks": [
+        "Durango 206, Colonia Campbell, Tampico",
+        "Tampico Jewish Community Haven (1940s–1960s)"
+      ],
+      "street_photos": []
+    },
+    "salantai": {
+      "category": "ancestral_hub",
+      "era": "1720s–1871",
+      "headline": "Salantai (Salant), Lithuania — Tovbakh & Salant Mussar Cradle",
+      "story": "Eighteenth- and nineteenth-century Samogitian shtetl of Rabbi Zundel of Salant (father of R' Binyamin Beinish of Salant and R' Chaim Avigdor of Kėdainiai), HaTzaddik Rabbi Yosef Zundel of Salant (born Rosh Hashanah 5546 / Sept 5, 1785, spiritual founder of the Mussar movement), and his only son Rabbi Yehudah Aryeh Leib Salant (born 1830) prior to their December 1837 aliyah to Old City Jerusalem and subsequent family ties to Boston, Chelsea, and New York.",
+      "landmarks": [
+        "Salantai (Salant), Telšiai District, Lithuania",
+        "LVIA 1816, 1834 & 1845 Salantai Revision Lists"
+      ],
+      "street_photos": []
+    },
+    "rehovot": {
+      "category": "ancestral_hub",
+      "era": "1950s–Present",
+      "headline": "Rehovot, Israel — Uncle Naftali Hertzka (\"Naftuletzke\") Friedman & Israeli Cousins",
+      "story": "Post-war Israeli home of Avraham Meir Friedman's brother Naftali Hertzka (\"Naftuletzke / Herman\") Friedman z\"l (d. November 1984) and wife Chana née Kassirer, where they raised children Rivka (\"Rivkele\"), Yisroel, and Chaim Friedman—anchoring a living branch of Friedman first and second cousins in Israel.",
+      "landmarks": [
+        "Rehovot, Israel",
+        "Rehovot Old Cemetery (Plot Chet, Row Aleph, Grave 8)"
+      ],
+      "street_photos": []
+    },
+    "nagykaroly": {
+      "category": "ancestral_hub",
+      "era": "1750s–1944",
+      "headline": "Krole (Nagykároly / Carei) — Wesselényi utca 3, the Lőwi-Stern-Freund-Oestreicher Dynasty & Aunt Pessel Israel",
+      "story": "Known in Yiddish as Krole, Nagykároly was the seat of two converging branches of our family for nearly two centuries. Carei Civil Death Entry #426 (Nov 27, 1902) proves 4x-great-grandfather Reb Naftali Hertzka HaLevi (Lőwi Hermann, ca. 1812 Miskolc – Nov 26, 1902, Gabbai for Jerusalem's Kolel Shomrei HaChomot) and 3x-great-grandfather Reb Yonasan Binyamin HaLevi (merchant Lőwi Jónás, father of 2x-great-grandmother Pearl Levy Friedman) lived at Wesselényi utca 3, while 4x-great-grandmother Raichel ('Stern Regina', d. Aug 23, 1883) descended from Krole luminaries HaGaon R' Yehoshua Freund (1767–1848) and Chief Rabbis HaGaon R' Moshe Aryeh Oestreicher (d. 1820) and HaGaon R' Meir Yehuda Oestreicher (d. 1774). Around 1916, Zaidy's aunt Pessel (Friedman) Israel settled in Carei with husband R' Yehuda Leib Israel and 3-year-old son HaRav Avraham Meir Israel (later the Hunyader Rov), passing away in Carei on October 14, 1925 (26 Tishrei 5686).",
+      "landmarks": [
+        "Wesselényi utca 3, Nagykároly (1902 Lőwi Hermann & Lőwi Jónás Family Home)",
+        "Nagykároly Jewish Cemeteries (Matzeivot of R' Meir Yehuda & R' Moshe Aryeh Oestreicher, R' Yehoshua Freund, Raichel Stern & Reb Naftali Hertzka HaLevi)",
+        "Aunt Pessel (Friedman) Israel Home & Oct 14, 1925 Resting Place"
+      ],
+      "street_photos": []
+    },
+    "trzcianka": {
+      "category": "ancestral_hub",
+      "era": "1785–1856",
+      "headline": "Trzcianka (Schönlanke) & Amsterdam — The Schlank Rabbinic Dynasty",
+      "story": "Hometown of HaGaon Rabbi Mordechai ben Shlomo Schlank (1785–1861, close disciple of R' Akiva Eiger, Segan in the Chatam Sofer's Pressburg Yeshiva, and scion of the Chacham Tzvi) and his wife Rebbetzin Breindel née Gudema (d. 1853). After living in Trzcianka (Schönlanke) and Amsterdam, the widowed R' Mordechai ascended to Old City Jerusalem in 1856 with sons HaRav Yochanan Hirsch Schlank and R' Gamliel Schlank (Jerusalem's first trained apothecary) and daughter Bluma Schlank, who married Rabbi Yehudah Aryeh Leib Salant.",
+      "landmarks": [
+        "Trzcianka (Schönlanke), Greater Poland / Posen",
+        "Amsterdam Ashkenazi Kehillah (Pre-1856 Aliyah Departure Hub)"
+      ],
+      "street_photos": []
+    }
+  },
+  "custom_pins": [
+    {
+      "id": "pin-williamsburg",
+      "label": "Williamsburg, Brooklyn (11211)",
+      "region": "Childhood Block • New York",
+      "category": "childhood_block",
+      "lat": 40.7081,
+      "lng": -73.9571,
+      "era": "1950s–2001",
+      "story": "First New York home for the Friedman-Goldman family after Bogotá and Jerusalem—where Yuda grew up and where Beylah (Baila) Friedman lived until 2001.",
+      "person_ids": [
+        "FAM-014"
+      ],
+      "linked_place_key": "brooklyn",
+      "photos": []
+    }
+  ]
+}

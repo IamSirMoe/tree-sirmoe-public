@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="description" content="Moe & Blima Friedman — Sixteen Generations of Family Genealogy, Stories, Migration Map & Primary Archival Documents — Historical Ancestral Archive." />
+  <title>Moe &amp; Blima — Historical Family Genealogy Archive (tree.sirmoe.com)</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231c4e5e'/%3E%3Cpath d='M16 25 C16 18 10 15 6 8 M16 25 C15 18 13 13 12 6 M16 25 C17 18 19 13 20 6 M16 25 C16 18 22 15 26 8' stroke='%23f7f5ef' stroke-width='2' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='16' cy='25' r='2.4' fill='%23f7f5ef'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="styles.css?v=20261224b" />
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#tree" class="brand" id="brandHomeLink">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 32 32" fill="none">
+            <path d="M16 26 C16 18 10 15 6 7 M16 26 C15 18 13 13 12 5 M16 26 C17 18 19 13 20 5 M16 26 C16 18 22 15 26 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="16" cy="26" r="2.6" fill="currentColor"/>
+          </svg>
+        </span>
+        <div>
+          <div class="brand-title">Moe &amp; Blima</div>
+          <div class="brand-sub">tree.sirmoe.com</div>
+        </div>
+      </a>
+
+      <div class="global-search-wrap">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+        </svg>
+        <input id="globalSearch" class="global-search-input" type="text" autocomplete="off" placeholder="Search people, Hebrew names, places, docs..." aria-label="Search genealogy archive" />
+        <span class="search-kbd" id="searchKbd">/</span>
+        <button id="searchClearBtn" class="search-clear-btn" type="button" hidden aria-label="Clear search">&times;</button>
+        <div id="searchDropdown" class="search-dropdown" role="listbox"></div>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary sections">
+        <button class="nav-btn active" data-view="tree" id="nav-tree">Tree</button>
+        <button class="nav-btn" data-view="atlas" id="nav-atlas">People <span class="nav-count" id="cnt-people">–</span></button>
+        <button class="nav-btn" data-view="directory" id="nav-directory">Directory</button>
+        <button class="nav-btn" data-view="map" id="nav-map">Map</button>
+        <button class="nav-btn" data-view="archive" id="nav-archive">Docs <span class="nav-count" id="cnt-docs">–</span></button>
+        <button class="nav-btn" data-view="chronicles" id="nav-chronicles">Stories</button>
+        <button class="nav-btn" data-view="memorials" id="nav-memorials">Yahrzeits</button>
+      </nav>
+
+      <div class="header-actions">
+        <button id="openStoryModalBtn" class="btn-subtle header-cta" type="button" title="Submit a family story, photo tip, or correction">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+          </svg>
+          <span>Add Story</span>
+        </button>
+
+        <button id="themeToggle" class="icon-btn" type="button" title="Toggle light/dark theme" aria-label="Toggle theme">
+          <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Summary -->
+  <section class="hero" id="heroSection">
+    <div class="hero-inner">
+      <div>
+        <h1 id="heroTitle">Moe &amp; Blima — Family Genealogy Atlas</h1>
+        <p class="hero-sub" id="heroSubtitle">Sixteen Generations of Family History, Stories &amp; Primary Archives — Historical Ancestral Archive.</p>
+      </div>
+      <div class="hero-stats" id="heroStats"></div>
+    </div>
+  </section>
+
+  <!-- Shared Filter Bar (shown on Tree / Atlas / Directory / Map) -->
+  <div class="filter-bar" id="filterBar">
+    <div class="filter-bar-inner">
+      <div class="chip-group" id="quadrantChips"></div>
+      <select id="genFilter" class="filter-select" aria-label="Filter by generation">
+        <option value="all">All Generations</option>
+      </select>
+      <select id="livingFilter" class="filter-select" aria-label="Filter by status" hidden><option value="all">Historical Archive (Deceased Only)</option></select>
+      <select id="specialFilter" class="filter-select" aria-label="Special filters">
+        <option value="all">All Records</option>
+        <option value="direct">Direct Ancestors</option>
+        <option value="has_story">Has Story / Bio</option>
+        <option value="has_docs">Has Linked Documents</option>
+        <option value="verified">Primary Verified</option>
+        <option value="candidate">Candidates to Verify</option>
+      </select>
+      <div class="filter-summary">
+        <span id="filterCountLabel">Loading...</span>
+        <button id="resetFiltersBtn" class="link-reset" type="button" hidden>Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Active View Canvas -->
+  <main class="main-content" id="mainContent">
+    <div class="empty-state">
+      <h3>Loading Family Genealogy Archive…</h3>
+      <p>Preparing 16 generations of people, stories, migration routes, and archival scans.</p>
+    </div>
+  </main>
+
+  <!-- Slide-Over Person Dossier Drawer -->
+  <div class="drawer-backdrop" id="dossierBackdrop" role="dialog" aria-modal="true" aria-labelledby="dossierName">
+    <aside class="drawer-panel">
+      <div class="drawer-header">
+        <div class="drawer-header-main">
+          <div id="dossierPortraitSlot"></div>
+          <div>
+            <div id="dossierBadges" class="tag-row"></div>
+            <h2 class="drawer-title" id="dossierName"></h2>
+            <div class="drawer-hebrew hebrew" id="dossierHebrew"></div>
+          </div>
+        </div>
+        <button class="icon-btn" id="dossierCloseBtn" type="button" aria-label="Close profile">&times;</button>
+      </div>
+      <div class="drawer-actions" id="dossierActions"></div>
+      <div class="drawer-body" id="dossierBody"></div>
+    </aside>
+  </div>
+
+  <!-- Archival Document Lightbox / Reader Modal -->
+  <div class="lightbox-backdrop" id="lightboxBackdrop" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-modal">
+      <div class="lightbox-head">
+        <div>
+          <h3 class="lightbox-title" id="lightboxTitle"></h3>
+          <div class="lightbox-sub" id="lightboxSub"></div>
+        </div>
+        <div class="lightbox-controls" id="lightboxControls"></div>
+      </div>
+      <div class="lightbox-body" id="lightboxBody"></div>
+      <div class="lightbox-foot" id="lightboxFoot"></div>
+    </div>
+  </div>
+
+  <!-- Submit a Story / Correction Modal -->
+  <div class="lightbox-backdrop" id="storyModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="storyModalTitle">
+    <div class="story-modal">
+      <div class="lightbox-head">
+        <div>
+          <h3 class="lightbox-title" id="storyModalTitle">Share a Family Story or Correction</h3>
+          <div class="lightbox-sub">Help grow the Friedman, Lieberman, Weinschneider &amp; Yablonovich family archive</div>
+        </div>
+        <button type="button" class="icon-btn" id="storyModalCloseBtn" aria-label="Close form">&times;</button>
+      </div>
+      <form id="storySubmitForm" class="story-form">
+        <div class="form-grid-2">
+          <label class="form-field">
+            <span>Submission Type</span>
+            <select id="sfType" required>
+              <option value="Family Story / Memory">Family Story / Memory</option>
+              <option value="Date, Name or Place Correction">Date, Name or Place Correction</option>
+              <option value="Add a Missing Relative">Add a Missing Relative</option>
+              <option value="Photo or Archival Document">Photo or Archival Document</option>
+            </select>
+          </label>
+          <label class="form-field">
+            <span>About Person (optional)</span>
+            <input id="sfPerson" type="text" list="sfPeopleList" placeholder="e.g. Avraham Meir Friedman (FAM-013)" />
+            <datalist id="sfPeopleList"></datalist>
+          </label>
+        </div>
+
+        <div class="form-grid-2">
+          <label class="form-field">
+            <span>Your Name *</span>
+            <input id="sfAuthor" type="text" required placeholder="Your full name" />
+          </label>
+          <label class="form-field">
+            <span>Your Relationship</span>
+            <input id="sfRelation" type="text" placeholder="e.g. Cousin, Granddaughter, Family Historian" />
+          </label>
+        </div>
+
+        <label class="form-field">
+          <span>Story, Memory, or Correction Details *</span>
+          <textarea id="sfBody" rows="5" required placeholder="Share a memory, Hebrew name, birth/yahrzeit date, shtetl detail, or correction..."></textarea>
+        </label>
+
+        <label class="form-field">
+          <span>Photo / Source Link (optional)</span>
+          <input id="sfLink" type="url" placeholder="Google Drive, Ancestry, JewishGen, or photo album link" />
+        </label>
+
+        <div class="story-form-footer">
+          <div class="story-form-hint">Choose how to send this to Moe — no account needed:</div>
+          <div class="story-form-buttons">
+            <button type="button" class="btn-subtle" id="sfCopyBtn">Copy for WhatsApp / Text</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Add Place / Travel Pin Modal -->
+  <div class="lightbox-backdrop" id="placePinModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="placePinModalTitle">
+    <div class="story-modal">
+      <div class="lightbox-head">
+        <div>
+          <h3 class="lightbox-title" id="placePinModalTitle">Pin a Family Place or Travel Memory</h3>
+          <div class="lightbox-sub">Add a childhood street, ancestral landmark, or family trip to the Where We Lived &amp; Traveled atlas</div>
+        </div>
+        <button type="button" class="icon-btn" id="placePinModalCloseBtn" aria-label="Close pin composer">&times;</button>
+      </div>
+      <form id="placePinForm" class="story-form">
+        <div class="form-grid-2">
+          <label class="form-field">
+            <span>Place Name *</span>
+            <input id="pfLabel" type="text" required placeholder="e.g. 13th Ave Bakery, Boro Park or Rome Family Trip" />
+          </label>
+          <label class="form-field">
+            <span>Category *</span>
+            <select id="pfCategory" required>
+              <option value="travel">Family Travel &amp; Trip</option>
+              <option value="childhood_block">Childhood Block / Street</option>
+              <option value="family_home">Family Home</option>
+              <option value="ancestral_hub">Ancestral Town / Landmark</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="form-grid-2">
+          <label class="form-field">
+            <span>Region / Country *</span>
+            <input id="pfRegion" type="text" required placeholder="e.g. Brooklyn, NY or Israel or Italy" />
+          </label>
+          <label class="form-field">
+            <span>Year / Era</span>
+            <input id="pfEra" type="text" placeholder="e.g. Summer 2026 or 1980s" />
+          </label>
+        </div>
+
+        <div class="form-grid-2">
+          <label class="form-field">
+            <span>Latitude *</span>
+            <input id="pfLat" type="number" step="0.0001" required placeholder="e.g. 40.6345" />
+          </label>
+          <label class="form-field">
+            <span>Longitude *</span>
+            <input id="pfLng" type="number" step="0.0001" required placeholder="e.g. -73.9905" />
+          </label>
+        </div>
+
+        <label class="form-field">
+          <span>Place Story or Travel Memory *</span>
+          <textarea id="pfStory" rows="4" required placeholder="Who lived or traveled here? What street, shul, or memory should the kids remember?"></textarea>
+        </label>
+
+        <label class="form-field">
+          <span>Street / Trip Photo URL (optional)</span>
+          <input id="pfPhotoUrl" type="url" placeholder="https://... or assets/places/photo.jpg" />
+        </label>
+
+        <div class="story-form-footer">
+          <div class="story-form-hint">Tip: You can click anywhere on the map in "Pick Location" mode to auto-fill coordinates. Export <code>data/places_stories.json</code> to commit permanently.</div>
+          <div class="story-form-buttons">
+            <button type="submit" class="btn-primary" id="pfSaveBtn">Add Pin to Atlas</button>
+            <button type="button" class="btn-subtle" id="pfExportAfterBtn">Save &amp; Download places_stories.json</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="siteFooter">
+    Moe &amp; Blima Historical Family Genealogy Archive • tree.sirmoe.com
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="app.js?v=20261224b" defer></script>
+</body>
+</html>
